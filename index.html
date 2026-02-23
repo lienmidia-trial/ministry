@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ministry Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Ministry Hub</p>
+        <h1>Prayers & Talks for Your Community</h1>
+        <p>
+          A simple app to share daily prayers and "TED-talk"-style ministry messages that inspire people to live out their faith.
+        </p>
+        <a href="#content" class="button">Explore Content</a>
+      </div>
+    </header>
+
+    <main id="content" class="layout">
+      <section class="card" aria-labelledby="prayers-title">
+        <div class="card__header">
+          <h2 id="prayers-title">Prayers</h2>
+          <button id="new-prayer" class="small-button" type="button">Next prayer</button>
+        </div>
+        <blockquote id="prayer-text"></blockquote>
+        <p id="prayer-theme" class="theme"></p>
+      </section>
+
+      <section class="card" aria-labelledby="talks-title">
+        <div class="card__header">
+          <h2 id="talks-title">Talks (TED-style)</h2>
+          <label class="filter-label" for="talk-filter">Filter</label>
+          <select id="talk-filter">
+            <option value="all">All topics</option>
+            <option value="hope">Hope</option>
+            <option value="service">Service</option>
+            <option value="leadership">Leadership</option>
+          </select>
+        </div>
+        <ul id="talk-list" class="talk-list"></ul>
+      </section>
+    </main>
+
+    <footer class="footer">Built for your ministry team</footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
